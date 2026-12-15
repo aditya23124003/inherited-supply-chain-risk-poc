@@ -1,0 +1,21 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Local caches and cloned repos (reproducible via `bear-poc run`)
+.cache/
+data/sboms/
+
+# Submission pack (kept untracked locally)
+BEAR_SUBMISSION_PACK.md
+
+# OS / editor
+.DS_Store
+*.swp

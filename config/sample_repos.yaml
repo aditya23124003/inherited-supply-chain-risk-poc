@@ -1,0 +1,60 @@
+# Sample open-source repositories for the BEAR inherited-risk PoC.
+# All 8 repos are from distinct GitHub orgs across 3 ecosystems (Python, npm, Go),
+# have public OpenSSF Scorecard records, and commit lockfiles/manifests that Syft parses.
+
+thresholds:
+  # Heuristic cutoffs (documented explicitly as design choices, not universal grades).
+  root_good_score: 6.5
+  dependency_low_score: 5.0
+  check_fail_score: 5
+  shared_min_in_degree: 2
+
+key_checks:
+  - Maintained
+  - Vulnerabilities
+  - Branch-Protection
+  - Code-Review
+  - Security-Policy
+
+settings:
+  repos_dir: /tmp/bear_repos
+  cache_dir: .cache
+  sbom_dir: data/sboms
+  data_dir: data
+  reports_dir: reports
+  max_workers: 6
+  osv_batch_size: 200
+  request_timeout_s: 20.0
+  # Optional cap per repo for fast smoke tests (null = analyze all SBOM packages).
+  max_deps_per_repo: null
+
+repos:
+  # Python (PyPI)
+  - repo: pallets/flask
+    ecosystem: pypi
+    manifest_hint: uv.lock
+  - repo: pytest-dev/pytest
+    ecosystem: pypi
+    manifest_hint: uv.lock
+  - repo: encode/httpx
+    ecosystem: pypi
+    manifest_hint: requirements.txt
+
+  # JavaScript (npm) — Syft scans root package-lock.json runtime deps (devDependencies skipped by default)
+  - repo: koajs/koa
+    ecosystem: npm
+    manifest_hint: package-lock.json
+  - repo: axios/axios
+    ecosystem: npm
+    manifest_hint: package-lock.json
+  - repo: mochajs/mocha
+    ecosystem: npm
+    manifest_hint: package-lock.json
+
+  # Go (golang) — root go.mod (nested examples/tutorials/paritytest go.mod files excluded)
+  - repo: cli/cli
+    ecosystem: go
+    manifest_hint: go.mod
+  - repo: gin-gonic/gin
+    ecosystem: go
+    manifest_hint: go.mod

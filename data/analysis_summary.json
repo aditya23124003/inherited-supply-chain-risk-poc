@@ -1,0 +1,1097 @@
+{
+  "metadata": {
+    "started_at": "2026-12-15T04:19:03.199575+00:00",
+    "finished_at": "2026-12-15T04:19:04.169451+00:00",
+    "config_path": "config/sample_repos.yaml",
+    "syft_version": "syft 1.57.2",
+    "cache_stats": {
+      "hits": 1169,
+      "misses": 2,
+      "errors": 0
+    },
+    "osv_batch_failures": 0
+  },
+  "thresholds": {
+    "root_good_score": 6.5,
+    "dependency_low_score": 5.0,
+    "check_fail_score": 5,
+    "shared_min_in_degree": 2
+  },
+  "overview": {
+    "root_repos_count": 8,
+    "dependency_occurrences": 408,
+    "unique_packages": 398,
+    "unique_mapped_github_repos": 333,
+    "unique_scored_github_repos": 288,
+    "depth_breakdown": {
+      "transitive": 233,
+      "direct": 175
+    },
+    "visibility_breakdown": {
+      "no_scorecard": 50,
+      "scored": 338,
+      "no_repo_mapping": 3,
+      "non_github_repo": 17
+    },
+    "visibility_gap_count": 70,
+    "visibility_gap_pct": 17.2,
+    "visibility_by_ecosystem": {
+      "go": {
+        "scored": 171,
+        "no_scorecard": 13,
+        "non_github_repo": 17
+      },
+      "npm": {
+        "scored": 73,
+        "no_scorecard": 11
+      },
+      "pypi": {
+        "no_scorecard": 26,
+        "scored": 94,
+        "no_repo_mapping": 3
+      }
+    },
+    "unique_osv_vuln_ids": 131,
+    "unique_canonical_advisories": 95
+  },
+  "q1_common_security_gaps": {
+    "dependency_check_failure_rates": {
+      "all": [
+        {
+          "check": "Branch-Protection",
+          "evaluated_repos": 183,
+          "failing_repos": 174,
+          "inconclusive_repos": 105,
+          "fail_rate_pct": 95.1,
+          "mean_score": 1.15
+        },
+        {
+          "check": "CII-Best-Practices",
+          "evaluated_repos": 288,
+          "failing_repos": 272,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 94.4,
+          "mean_score": 0.31
+        },
+        {
+          "check": "Fuzzing",
+          "evaluated_repos": 288,
+          "failing_repos": 216,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 75.0,
+          "mean_score": 2.5
+        },
+        {
+          "check": "SAST",
+          "evaluated_repos": 260,
+          "failing_repos": 194,
+          "inconclusive_repos": 23,
+          "fail_rate_pct": 74.6,
+          "mean_score": 2.31
+        },
+        {
+          "check": "Pinned-Dependencies",
+          "evaluated_repos": 253,
+          "failing_repos": 155,
+          "inconclusive_repos": 35,
+          "fail_rate_pct": 61.3,
+          "mean_score": 3.57
+        },
+        {
+          "check": "Code-Review",
+          "evaluated_repos": 288,
+          "failing_repos": 162,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 56.2,
+          "mean_score": 4.25
+        },
+        {
+          "check": "Signed-Releases",
+          "evaluated_repos": 35,
+          "failing_repos": 19,
+          "inconclusive_repos": 253,
+          "fail_rate_pct": 54.3,
+          "mean_score": 4.29
+        },
+        {
+          "check": "Maintained",
+          "evaluated_repos": 288,
+          "failing_repos": 148,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 51.4,
+          "mean_score": 4.76
+        },
+        {
+          "check": "Token-Permissions",
+          "evaluated_repos": 252,
+          "failing_repos": 129,
+          "inconclusive_repos": 36,
+          "fail_rate_pct": 51.2,
+          "mean_score": 4.82
+        },
+        {
+          "check": "Security-Policy",
+          "evaluated_repos": 288,
+          "failing_repos": 146,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 50.7,
+          "mean_score": 4.85
+        },
+        {
+          "check": "CI-Tests",
+          "evaluated_repos": 42,
+          "failing_repos": 8,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 19.0,
+          "mean_score": 7.69
+        },
+        {
+          "check": "Vulnerabilities",
+          "evaluated_repos": 47,
+          "failing_repos": 7,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 14.9,
+          "mean_score": 8.19
+        },
+        {
+          "check": "Dependency-Update-Tool",
+          "evaluated_repos": 46,
+          "failing_repos": 5,
+          "inconclusive_repos": 1,
+          "fail_rate_pct": 10.9,
+          "mean_score": 8.91
+        },
+        {
+          "check": "Contributors",
+          "evaluated_repos": 42,
+          "failing_repos": 1,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 2.4,
+          "mean_score": 9.64
+        },
+        {
+          "check": "Binary-Artifacts",
+          "evaluated_repos": 288,
+          "failing_repos": 2,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.7,
+          "mean_score": 9.92
+        },
+        {
+          "check": "Dangerous-Workflow",
+          "evaluated_repos": 252,
+          "failing_repos": 0,
+          "inconclusive_repos": 36,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        },
+        {
+          "check": "License",
+          "evaluated_repos": 288,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 9.86
+        },
+        {
+          "check": "Packaging",
+          "evaluated_repos": 53,
+          "failing_repos": 0,
+          "inconclusive_repos": 235,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        }
+      ],
+      "go": [
+        {
+          "check": "CII-Best-Practices",
+          "evaluated_repos": 147,
+          "failing_repos": 143,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 97.3,
+          "mean_score": 0.19
+        },
+        {
+          "check": "Branch-Protection",
+          "evaluated_repos": 86,
+          "failing_repos": 83,
+          "inconclusive_repos": 61,
+          "fail_rate_pct": 96.5,
+          "mean_score": 1.07
+        },
+        {
+          "check": "SAST",
+          "evaluated_repos": 120,
+          "failing_repos": 89,
+          "inconclusive_repos": 22,
+          "fail_rate_pct": 74.2,
+          "mean_score": 2.42
+        },
+        {
+          "check": "Fuzzing",
+          "evaluated_repos": 147,
+          "failing_repos": 102,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 69.4,
+          "mean_score": 3.06
+        },
+        {
+          "check": "Signed-Releases",
+          "evaluated_repos": 16,
+          "failing_repos": 10,
+          "inconclusive_repos": 131,
+          "fail_rate_pct": 62.5,
+          "mean_score": 3.62
+        },
+        {
+          "check": "Security-Policy",
+          "evaluated_repos": 147,
+          "failing_repos": 88,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 59.9,
+          "mean_score": 4.02
+        },
+        {
+          "check": "Token-Permissions",
+          "evaluated_repos": 126,
+          "failing_repos": 71,
+          "inconclusive_repos": 21,
+          "fail_rate_pct": 56.3,
+          "mean_score": 4.29
+        },
+        {
+          "check": "Pinned-Dependencies",
+          "evaluated_repos": 127,
+          "failing_repos": 70,
+          "inconclusive_repos": 20,
+          "fail_rate_pct": 55.1,
+          "mean_score": 4.11
+        },
+        {
+          "check": "Maintained",
+          "evaluated_repos": 147,
+          "failing_repos": 74,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 50.3,
+          "mean_score": 4.78
+        },
+        {
+          "check": "Code-Review",
+          "evaluated_repos": 147,
+          "failing_repos": 71,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 48.3,
+          "mean_score": 4.95
+        },
+        {
+          "check": "Dependency-Update-Tool",
+          "evaluated_repos": 20,
+          "failing_repos": 4,
+          "inconclusive_repos": 1,
+          "fail_rate_pct": 20.0,
+          "mean_score": 8.0
+        },
+        {
+          "check": "Vulnerabilities",
+          "evaluated_repos": 21,
+          "failing_repos": 3,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 14.3,
+          "mean_score": 7.95
+        },
+        {
+          "check": "CI-Tests",
+          "evaluated_repos": 16,
+          "failing_repos": 2,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 12.5,
+          "mean_score": 8.38
+        },
+        {
+          "check": "Contributors",
+          "evaluated_repos": 16,
+          "failing_repos": 1,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 6.2,
+          "mean_score": 9.31
+        },
+        {
+          "check": "Binary-Artifacts",
+          "evaluated_repos": 147,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 9.97
+        },
+        {
+          "check": "Dangerous-Workflow",
+          "evaluated_repos": 126,
+          "failing_repos": 0,
+          "inconclusive_repos": 21,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        },
+        {
+          "check": "License",
+          "evaluated_repos": 147,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 9.93
+        },
+        {
+          "check": "Packaging",
+          "evaluated_repos": 14,
+          "failing_repos": 0,
+          "inconclusive_repos": 133,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        }
+      ],
+      "npm": [
+        {
+          "check": "CII-Best-Practices",
+          "evaluated_repos": 63,
+          "failing_repos": 63,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 100.0,
+          "mean_score": 0.0
+        },
+        {
+          "check": "Fuzzing",
+          "evaluated_repos": 63,
+          "failing_repos": 62,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 98.4,
+          "mean_score": 0.16
+        },
+        {
+          "check": "Branch-Protection",
+          "evaluated_repos": 50,
+          "failing_repos": 47,
+          "inconclusive_repos": 13,
+          "fail_rate_pct": 94.0,
+          "mean_score": 0.64
+        },
+        {
+          "check": "Code-Review",
+          "evaluated_repos": 63,
+          "failing_repos": 50,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 79.4,
+          "mean_score": 2.3
+        },
+        {
+          "check": "Pinned-Dependencies",
+          "evaluated_repos": 51,
+          "failing_repos": 40,
+          "inconclusive_repos": 12,
+          "fail_rate_pct": 78.4,
+          "mean_score": 2.25
+        },
+        {
+          "check": "Maintained",
+          "evaluated_repos": 63,
+          "failing_repos": 49,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 77.8,
+          "mean_score": 2.37
+        },
+        {
+          "check": "SAST",
+          "evaluated_repos": 62,
+          "failing_repos": 47,
+          "inconclusive_repos": 1,
+          "fail_rate_pct": 75.8,
+          "mean_score": 1.94
+        },
+        {
+          "check": "Token-Permissions",
+          "evaluated_repos": 51,
+          "failing_repos": 27,
+          "inconclusive_repos": 12,
+          "fail_rate_pct": 52.9,
+          "mean_score": 4.69
+        },
+        {
+          "check": "CI-Tests",
+          "evaluated_repos": 14,
+          "failing_repos": 6,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 42.9,
+          "mean_score": 5.0
+        },
+        {
+          "check": "Security-Policy",
+          "evaluated_repos": 63,
+          "failing_repos": 21,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 33.3,
+          "mean_score": 6.43
+        },
+        {
+          "check": "Vulnerabilities",
+          "evaluated_repos": 14,
+          "failing_repos": 3,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 21.4,
+          "mean_score": 8.0
+        },
+        {
+          "check": "Dependency-Update-Tool",
+          "evaluated_repos": 14,
+          "failing_repos": 1,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 7.1,
+          "mean_score": 9.29
+        },
+        {
+          "check": "Binary-Artifacts",
+          "evaluated_repos": 63,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        },
+        {
+          "check": "Contributors",
+          "evaluated_repos": 14,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        },
+        {
+          "check": "Dangerous-Workflow",
+          "evaluated_repos": 51,
+          "failing_repos": 0,
+          "inconclusive_repos": 12,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        },
+        {
+          "check": "License",
+          "evaluated_repos": 63,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 9.9
+        },
+        {
+          "check": "Packaging",
+          "evaluated_repos": 3,
+          "failing_repos": 0,
+          "inconclusive_repos": 60,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        },
+        {
+          "check": "Signed-Releases",
+          "evaluated_repos": 0,
+          "failing_repos": 0,
+          "inconclusive_repos": 63,
+          "fail_rate_pct": 0.0,
+          "mean_score": null
+        }
+      ],
+      "pypi": [
+        {
+          "check": "Branch-Protection",
+          "evaluated_repos": 47,
+          "failing_repos": 44,
+          "inconclusive_repos": 31,
+          "fail_rate_pct": 93.6,
+          "mean_score": 1.83
+        },
+        {
+          "check": "CII-Best-Practices",
+          "evaluated_repos": 78,
+          "failing_repos": 66,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 84.6,
+          "mean_score": 0.79
+        },
+        {
+          "check": "SAST",
+          "evaluated_repos": 78,
+          "failing_repos": 58,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 74.4,
+          "mean_score": 2.42
+        },
+        {
+          "check": "Fuzzing",
+          "evaluated_repos": 78,
+          "failing_repos": 52,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 66.7,
+          "mean_score": 3.33
+        },
+        {
+          "check": "Pinned-Dependencies",
+          "evaluated_repos": 75,
+          "failing_repos": 45,
+          "inconclusive_repos": 3,
+          "fail_rate_pct": 60.0,
+          "mean_score": 3.53
+        },
+        {
+          "check": "Code-Review",
+          "evaluated_repos": 78,
+          "failing_repos": 41,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 52.6,
+          "mean_score": 4.53
+        },
+        {
+          "check": "Security-Policy",
+          "evaluated_repos": 78,
+          "failing_repos": 37,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 47.4,
+          "mean_score": 5.15
+        },
+        {
+          "check": "Signed-Releases",
+          "evaluated_repos": 19,
+          "failing_repos": 9,
+          "inconclusive_repos": 59,
+          "fail_rate_pct": 47.4,
+          "mean_score": 4.84
+        },
+        {
+          "check": "Token-Permissions",
+          "evaluated_repos": 75,
+          "failing_repos": 31,
+          "inconclusive_repos": 3,
+          "fail_rate_pct": 41.3,
+          "mean_score": 5.8
+        },
+        {
+          "check": "Maintained",
+          "evaluated_repos": 78,
+          "failing_repos": 25,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 32.1,
+          "mean_score": 6.67
+        },
+        {
+          "check": "Vulnerabilities",
+          "evaluated_repos": 12,
+          "failing_repos": 1,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 8.3,
+          "mean_score": 8.83
+        },
+        {
+          "check": "Binary-Artifacts",
+          "evaluated_repos": 78,
+          "failing_repos": 2,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 2.6,
+          "mean_score": 9.76
+        },
+        {
+          "check": "CI-Tests",
+          "evaluated_repos": 12,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 9.92
+        },
+        {
+          "check": "Contributors",
+          "evaluated_repos": 12,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 9.67
+        },
+        {
+          "check": "Dangerous-Workflow",
+          "evaluated_repos": 75,
+          "failing_repos": 0,
+          "inconclusive_repos": 3,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        },
+        {
+          "check": "Dependency-Update-Tool",
+          "evaluated_repos": 12,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        },
+        {
+          "check": "License",
+          "evaluated_repos": 78,
+          "failing_repos": 0,
+          "inconclusive_repos": 0,
+          "fail_rate_pct": 0.0,
+          "mean_score": 9.71
+        },
+        {
+          "check": "Packaging",
+          "evaluated_repos": 36,
+          "failing_repos": 0,
+          "inconclusive_repos": 42,
+          "fail_rate_pct": 0.0,
+          "mean_score": 10.0
+        }
+      ]
+    },
+    "root_check_counts": {
+      "Binary-Artifacts": {
+        "evaluated": 8,
+        "failing": 0,
+        "inconclusive": 0
+      },
+      "Branch-Protection": {
+        "evaluated": 5,
+        "failing": 3,
+        "inconclusive": 3
+      },
+      "CII-Best-Practices": {
+        "evaluated": 8,
+        "failing": 8,
+        "inconclusive": 0
+      },
+      "Code-Review": {
+        "evaluated": 8,
+        "failing": 2,
+        "inconclusive": 0
+      },
+      "Dangerous-Workflow": {
+        "evaluated": 8,
+        "failing": 0,
+        "inconclusive": 0
+      },
+      "Fuzzing": {
+        "evaluated": 8,
+        "failing": 6,
+        "inconclusive": 0
+      },
+      "License": {
+        "evaluated": 8,
+        "failing": 0,
+        "inconclusive": 0
+      },
+      "Maintained": {
+        "evaluated": 8,
+        "failing": 0,
+        "inconclusive": 0
+      },
+      "Packaging": {
+        "evaluated": 6,
+        "failing": 0,
+        "inconclusive": 2
+      },
+      "Pinned-Dependencies": {
+        "evaluated": 8,
+        "failing": 3,
+        "inconclusive": 0
+      },
+      "SAST": {
+        "evaluated": 8,
+        "failing": 5,
+        "inconclusive": 0
+      },
+      "Security-Policy": {
+        "evaluated": 8,
+        "failing": 2,
+        "inconclusive": 0
+      },
+      "Signed-Releases": {
+        "evaluated": 3,
+        "failing": 0,
+        "inconclusive": 5
+      },
+      "Token-Permissions": {
+        "evaluated": 8,
+        "failing": 4,
+        "inconclusive": 0
+      }
+    }
+  },
+  "q2_hidden_dependency_risk": {
+    "good_root_threshold": 6.5,
+    "dependency_low_threshold": 5.0,
+    "good_roots_count": 5,
+    "good_roots_with_low_score_dep": 5,
+    "good_roots_with_low_score_dep_pct": 100.0,
+    "good_roots_with_transitive_low_score_dep": 5,
+    "good_roots_with_osv_dep": 2,
+    "good_roots_with_osv_dep_pct": 40.0,
+    "good_roots_with_transitive_osv_dep": 2,
+    "roots": [
+      {
+        "repo": "pallets/flask",
+        "ecosystem": "pypi",
+        "scorecard_score": 7.1,
+        "is_good_root": true,
+        "low_score_deps_total": 19,
+        "low_score_deps_direct": 5,
+        "low_score_deps_transitive": 14,
+        "osv_affected_deps_total": 7,
+        "osv_affected_deps_direct": 2,
+        "osv_affected_deps_transitive": 5
+      },
+      {
+        "repo": "pytest-dev/pytest",
+        "ecosystem": "pypi",
+        "scorecard_score": 7.9,
+        "is_good_root": true,
+        "low_score_deps_total": 8,
+        "low_score_deps_direct": 5,
+        "low_score_deps_transitive": 3,
+        "osv_affected_deps_total": 6,
+        "osv_affected_deps_direct": 3,
+        "osv_affected_deps_transitive": 3
+      },
+      {
+        "repo": "encode/httpx",
+        "ecosystem": "pypi",
+        "scorecard_score": 5.7,
+        "is_good_root": false,
+        "low_score_deps_total": 3,
+        "low_score_deps_direct": 3,
+        "low_score_deps_transitive": 0,
+        "osv_affected_deps_total": 3,
+        "osv_affected_deps_direct": 3,
+        "osv_affected_deps_transitive": 0
+      },
+      {
+        "repo": "koajs/koa",
+        "ecosystem": "npm",
+        "scorecard_score": 7.7,
+        "is_good_root": true,
+        "low_score_deps_total": 14,
+        "low_score_deps_direct": 5,
+        "low_score_deps_transitive": 9,
+        "osv_affected_deps_total": 0,
+        "osv_affected_deps_direct": 0,
+        "osv_affected_deps_transitive": 0
+      },
+      {
+        "repo": "axios/axios",
+        "ecosystem": "npm",
+        "scorecard_score": 7.4,
+        "is_good_root": true,
+        "low_score_deps_total": 11,
+        "low_score_deps_direct": 1,
+        "low_score_deps_transitive": 10,
+        "osv_affected_deps_total": 0,
+        "osv_affected_deps_direct": 0,
+        "osv_affected_deps_transitive": 0
+      },
+      {
+        "repo": "mochajs/mocha",
+        "ecosystem": "npm",
+        "scorecard_score": 6.2,
+        "is_good_root": false,
+        "low_score_deps_total": 14,
+        "low_score_deps_direct": 10,
+        "low_score_deps_transitive": 4,
+        "osv_affected_deps_total": 4,
+        "osv_affected_deps_direct": 3,
+        "osv_affected_deps_transitive": 1
+      },
+      {
+        "repo": "cli/cli",
+        "ecosystem": "go",
+        "scorecard_score": 7.4,
+        "is_good_root": true,
+        "low_score_deps_total": 57,
+        "low_score_deps_direct": 19,
+        "low_score_deps_transitive": 38,
+        "osv_affected_deps_total": 0,
+        "osv_affected_deps_direct": 0,
+        "osv_affected_deps_transitive": 0
+      },
+      {
+        "repo": "gin-gonic/gin",
+        "ecosystem": "go",
+        "scorecard_score": 6.2,
+        "is_good_root": false,
+        "low_score_deps_total": 15,
+        "low_score_deps_direct": 7,
+        "low_score_deps_transitive": 8,
+        "osv_affected_deps_total": 2,
+        "osv_affected_deps_direct": 1,
+        "osv_affected_deps_transitive": 1
+      }
+    ]
+  },
+  "q3_shared_weak_points": {
+    "total_shared_upstreams": 30,
+    "high_priority_support_count": 12,
+    "visibility_gap_shared_count": 7,
+    "top_high_priority": [
+      {
+        "upstream_id": "github.com/pyca/cryptography",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "pypi",
+        "root_repos": "encode/httpx;pallets/flask",
+        "min_depth": 1,
+        "max_depth": 1,
+        "direct_roots": 2,
+        "transitive_roots": 0,
+        "unknown_depth_roots": 0,
+        "versions_seen": "cryptography@45.0.7;cryptography@49.0.0",
+        "osv_affected_versions": "cryptography@45.0.7;cryptography@49.0.0",
+        "visibility_status": "scored",
+        "scorecard_score": 8.5,
+        "osv_count": 13,
+        "canonical_advisory_count": 7,
+        "canonical_advisories": "CVE-2026-26007;CVE-2026-34073;CVE-2026-39892;CVE-2026-69247;CVE-2026-69248;CVE-2026-69249;GHSA-537c-gmf6-5ccf",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "CII-Best-Practices;SAST",
+        "support_note": "7 canonical advisory(ies) across 2 pinned version(s)"
+      },
+      {
+        "upstream_id": "github.com/urllib3/urllib3",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "pypi",
+        "root_repos": "pallets/flask;pytest-dev/pytest",
+        "min_depth": 2,
+        "max_depth": 3,
+        "direct_roots": 0,
+        "transitive_roots": 2,
+        "unknown_depth_roots": 0,
+        "versions_seen": "urllib3@2.6.3;urllib3@2.7.0",
+        "osv_affected_versions": "urllib3@2.6.3;urllib3@2.7.0",
+        "visibility_status": "scored",
+        "scorecard_score": 8.7,
+        "osv_count": 10,
+        "canonical_advisory_count": 5,
+        "canonical_advisories": "CVE-2026-44431;CVE-2026-44432;CVE-2026-97687;CVE-2026-97688;CVE-2026-97689",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "Signed-Releases",
+        "support_note": "5 canonical advisory(ies) across 2 pinned version(s)"
+      },
+      {
+        "upstream_id": "go:golang.org/x/net",
+        "is_mapped_repo": "false",
+        "in_degree_roots": 2,
+        "ecosystems": "go",
+        "root_repos": "cli/cli;gin-gonic/gin",
+        "min_depth": 1,
+        "max_depth": 2,
+        "direct_roots": 1,
+        "transitive_roots": 1,
+        "unknown_depth_roots": 0,
+        "versions_seen": "golang.org/x/net@v0.62.0;golang.org/x/net@v0.64.0",
+        "osv_affected_versions": "golang.org/x/net@v0.62.0",
+        "visibility_status": "non_github_repo",
+        "scorecard_score": "",
+        "osv_count": 2,
+        "canonical_advisory_count": 2,
+        "canonical_advisories": "CVE-2026-97044;CVE-2026-97047",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "",
+        "support_note": "2 canonical advisory(ies) across 1 pinned version(s); visibility gap (non_github_repo)"
+      },
+      {
+        "upstream_id": "github.com/pygments/pygments",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "pypi",
+        "root_repos": "pallets/flask;pytest-dev/pytest",
+        "min_depth": 1,
+        "max_depth": 2,
+        "direct_roots": 1,
+        "transitive_roots": 1,
+        "unknown_depth_roots": 0,
+        "versions_seen": "pygments@2.19.2;pygments@2.20.0",
+        "osv_affected_versions": "pygments@2.19.2",
+        "visibility_status": "scored",
+        "scorecard_score": 5.2,
+        "osv_count": 2,
+        "canonical_advisory_count": 1,
+        "canonical_advisories": "CVE-2026-4539",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "Branch-Protection;CII-Best-Practices;Maintained;Pinned-Dependencies;SAST;Security-Policy",
+        "support_note": "1 canonical advisory(ies) across 1 pinned version(s)"
+      },
+      {
+        "upstream_id": "github.com/certifi/python-certifi",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "pypi",
+        "root_repos": "pallets/flask;pytest-dev/pytest",
+        "min_depth": 2,
+        "max_depth": 3,
+        "direct_roots": 0,
+        "transitive_roots": 2,
+        "unknown_depth_roots": 0,
+        "versions_seen": "certifi@2026.1.4;certifi@2026.7.22",
+        "osv_affected_versions": "certifi@2026.1.4;certifi@2026.7.22",
+        "visibility_status": "scored",
+        "scorecard_score": 6.7,
+        "osv_count": 2,
+        "canonical_advisory_count": 1,
+        "canonical_advisories": "CVE-2026-144304",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "Branch-Protection;CII-Best-Practices;Fuzzing;SAST",
+        "support_note": "1 canonical advisory(ies) across 2 pinned version(s)"
+      },
+      {
+        "upstream_id": "github.com/psf/requests",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "pypi",
+        "root_repos": "pallets/flask;pytest-dev/pytest",
+        "min_depth": 1,
+        "max_depth": 2,
+        "direct_roots": 1,
+        "transitive_roots": 1,
+        "unknown_depth_roots": 0,
+        "versions_seen": "requests@2.32.5;requests@2.34.2",
+        "osv_affected_versions": "requests@2.32.5",
+        "visibility_status": "scored",
+        "scorecard_score": 7.7,
+        "osv_count": 2,
+        "canonical_advisory_count": 1,
+        "canonical_advisories": "CVE-2026-25645",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "CII-Best-Practices;Maintained;Signed-Releases",
+        "support_note": "1 canonical advisory(ies) across 1 pinned version(s)"
+      },
+      {
+        "upstream_id": "github.com/pytest-dev/pytest",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "pypi",
+        "root_repos": "encode/httpx;pallets/flask",
+        "min_depth": 1,
+        "max_depth": 1,
+        "direct_roots": 2,
+        "transitive_roots": 0,
+        "unknown_depth_roots": 0,
+        "versions_seen": "pytest@8.4.1;pytest@9.1.1",
+        "osv_affected_versions": "pytest@8.4.1",
+        "visibility_status": "scored",
+        "scorecard_score": 7.9,
+        "osv_count": 2,
+        "canonical_advisory_count": 1,
+        "canonical_advisories": "CVE-2025-71176",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "Branch-Protection;CII-Best-Practices;Fuzzing;SAST",
+        "support_note": "1 canonical advisory(ies) across 1 pinned version(s)"
+      },
+      {
+        "upstream_id": "github.com/kjd/idna",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "pypi",
+        "root_repos": "pallets/flask;pytest-dev/pytest",
+        "min_depth": 2,
+        "max_depth": 3,
+        "direct_roots": 0,
+        "transitive_roots": 2,
+        "unknown_depth_roots": 0,
+        "versions_seen": "idna@3.11;idna@3.18",
+        "osv_affected_versions": "idna@3.11",
+        "visibility_status": "scored",
+        "scorecard_score": 8.7,
+        "osv_count": 2,
+        "canonical_advisory_count": 1,
+        "canonical_advisories": "CVE-2026-45409",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "CII-Best-Practices;Code-Review",
+        "support_note": "1 canonical advisory(ies) across 1 pinned version(s)"
+      },
+      {
+        "upstream_id": "go:golang.org/x/crypto",
+        "is_mapped_repo": "false",
+        "in_degree_roots": 2,
+        "ecosystems": "go",
+        "root_repos": "cli/cli;gin-gonic/gin",
+        "min_depth": 1,
+        "max_depth": 2,
+        "direct_roots": 1,
+        "transitive_roots": 1,
+        "unknown_depth_roots": 0,
+        "versions_seen": "golang.org/x/crypto@v0.58.0;golang.org/x/crypto@v0.60.0",
+        "osv_affected_versions": "golang.org/x/crypto@v0.58.0",
+        "visibility_status": "non_github_repo",
+        "scorecard_score": "",
+        "osv_count": 1,
+        "canonical_advisory_count": 1,
+        "canonical_advisories": "GO-2026-5932",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "",
+        "support_note": "1 canonical advisory(ies) across 1 pinned version(s); visibility gap (non_github_repo)"
+      },
+      {
+        "upstream_id": "github.com/debug-js/debug",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "npm",
+        "root_repos": "axios/axios;mochajs/mocha",
+        "min_depth": 1,
+        "max_depth": 2,
+        "direct_roots": 1,
+        "transitive_roots": 1,
+        "unknown_depth_roots": 0,
+        "versions_seen": "debug@4.4.3",
+        "osv_affected_versions": "",
+        "visibility_status": "scored",
+        "scorecard_score": 2.8,
+        "osv_count": 0,
+        "canonical_advisory_count": 0,
+        "canonical_advisories": "",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "Branch-Protection;CII-Best-Practices;Code-Review;Fuzzing;Maintained;SAST;Security-Policy",
+        "support_note": "low Scorecard (2.8 < 5.0)"
+      },
+      {
+        "upstream_id": "github.com/mattn/go-isatty",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "go",
+        "root_repos": "cli/cli;gin-gonic/gin",
+        "min_depth": 1,
+        "max_depth": 1,
+        "direct_roots": 2,
+        "transitive_roots": 0,
+        "unknown_depth_roots": 0,
+        "versions_seen": "github.com/mattn/go-isatty@v0.0.20;github.com/mattn/go-isatty@v0.0.24",
+        "osv_affected_versions": "",
+        "visibility_status": "scored",
+        "scorecard_score": 3.2,
+        "osv_count": 0,
+        "canonical_advisory_count": 0,
+        "canonical_advisories": "",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "Branch-Protection;CII-Best-Practices;Code-Review;Fuzzing;Maintained;Pinned-Dependencies;SAST;Security-Policy;Token-Permissions",
+        "support_note": "low Scorecard (3.2 < 5.0)"
+      },
+      {
+        "upstream_id": "github.com/tartley/colorama",
+        "is_mapped_repo": "true",
+        "in_degree_roots": 2,
+        "ecosystems": "pypi",
+        "root_repos": "pallets/flask;pytest-dev/pytest",
+        "min_depth": 1,
+        "max_depth": 2,
+        "direct_roots": 1,
+        "transitive_roots": 1,
+        "unknown_depth_roots": 0,
+        "versions_seen": "colorama@0.4.6",
+        "osv_affected_versions": "",
+        "visibility_status": "scored",
+        "scorecard_score": 4.1,
+        "osv_count": 0,
+        "canonical_advisory_count": 0,
+        "canonical_advisories": "",
+        "priority_tier": "high_priority_support",
+        "failing_checks": "Branch-Protection;CII-Best-Practices;Fuzzing;Maintained;Pinned-Dependencies;SAST;Token-Permissions",
+        "support_note": "low Scorecard (4.1 < 5.0)"
+      }
+    ]
+  }
+}

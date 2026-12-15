@@ -1,0 +1,9 @@
+repo,ecosystem,commit_sha,manifest_hint,scorecard_status,scorecard_score,scorecard_date,is_good_root,total_deps,direct_deps,transitive_deps,unknown_depth_deps,scored_deps,visibility_gap_count,visibility_gap_pct,gap_no_repo,gap_non_github,gap_no_scorecard,gap_api_error,low_score_deps_total,low_score_deps_direct,low_score_deps_transitive,low_score_deps_unknown,osv_affected_deps_total,osv_affected_deps_direct,osv_affected_deps_transitive,osv_affected_deps_unknown,unique_osv_vulns,unique_canonical_advisories,root_check_maintained,root_check_vulnerabilities,root_check_branch_protection,root_check_code_review,root_check_security_policy
+pallets/flask,pypi,49943b5a9441,uv.lock,ok,7.1,2026-11-30,true,78,25,53,0,60,18,23.1,2,0,16,0,19,5,14,0,7,2,5,0,89,66,10,,3,0,9
+pytest-dev/pytest,pypi,25a8658c901c,uv.lock,ok,7.9,2026-11-30,true,30,21,9,0,22,8,26.7,1,0,7,0,8,5,3,0,6,3,3,0,21,11,10,,4,10,9
+encode/httpx,pypi,e347fb5e93b9,requirements.txt,ok,5.7,2026-12-14,false,15,15,0,0,12,3,20.0,0,0,3,0,3,3,0,0,3,3,0,0,17,9,7,,-1,9,0
+koajs/koa,npm,f01ca56999f0,package-lock.json,ok,7.7,2026-11-30,true,35,22,13,0,34,1,2.9,0,0,1,0,14,5,9,0,0,0,0,0,0,0,10,,-1,9,10
+axios/axios,npm,26fd9fd43a0c,package-lock.json,ok,7.4,2026-11-30,true,25,3,22,0,15,10,40.0,0,0,10,0,11,1,10,0,0,0,0,0,0,0,10,,5,8,10
+mochajs/mocha,npm,7ba3304e7cac,package-lock.json,ok,6.2,2026-11-30,false,24,16,8,0,24,0,0.0,0,0,0,0,14,10,4,0,4,3,1,0,11,11,10,,3,6,10
+cli/cli,go,46f1565c7f32,go.mod,ok,7.4,2026-11-30,true,169,58,111,0,148,21,12.4,0,11,10,0,57,19,38,0,0,0,0,0,0,0,10,,8,4,10
+gin-gonic/gin,go,c46982bef4e6,go.mod,ok,6.2,2026-11-30,false,32,15,17,0,23,9,28.1,0,6,3,0,15,7,8,0,2,1,1,0,3,3,10,,-1,9,0
